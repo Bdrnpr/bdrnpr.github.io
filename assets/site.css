@@ -57,7 +57,7 @@ h3 { font-size: 1.05rem; margin: 22px 0 6px; }
 .app-icon {
   width: 88px; height: 88px; border-radius: 22px;
   background: linear-gradient(135deg, var(--accent-2), #7b2cff 55%, #2a065c);
-  display: grid; place-items: center; font-weight: 900; font-size: 1.6rem; color: #fff;
+  display: block; object-fit: cover;
   box-shadow: 0 8px 24px rgba(123, 44, 255, .35);
 }
 .app h2 { margin: 0 0 6px; }
