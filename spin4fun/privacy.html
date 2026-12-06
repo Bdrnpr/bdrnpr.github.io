@@ -38,6 +38,7 @@
           <li>Kendi sunucumuz yoktur. Ayarlarınız ve spin bakiyeniz yalnızca cihazınızda saklanır; bize gönderilmez.</li>
           <li>Ödüllü reklamlar Google AdMob ile gösterilir. Google, reklam kimliği gibi cihaz bilgilerini kendi politikalarına göre işleyebilir.</li>
           <li>Yasal olarak gerektiği bölgelerde reklamdan önce Google'ın onay formu gösterilir; tercihinizi uygulama içinden değiştirebilirsiniz.</li>
+          <li>1.0 sürümüyle gelecek isteğe bağlı Premium, Google Play üzerinden tek seferlik satın alınır. Ödemeyi Google Play işler; kart veya ödeme bilgilerinizi görmeyiz.</li>
           <li>Analiz (analytics) veya çökme raporlama aracı kullanmayız.</li>
         </ul>
       </div>
@@ -50,7 +51,8 @@
           <tr><td>Uygulama ayarları</td><td>Dil (ilk açılışta cihaz dilinden seçilir), ses ve titreşim açık/kapalı, etkin içerik kategorileri.</td></tr>
           <tr><td>Oyun tercihleri</td><td>Her oyun için seçtiğiniz süre modu, süre değeri ve oyuncu sayısı.</td></tr>
           <tr><td>Gizlenen kartlar</td><td>Görmek istemediğiniz için gizlediğiniz içerik kartlarının listesi.</td></tr>
-          <tr><td>Spin bakiyesi</td><td>Kalan spin hakkınız, başlangıç bakiyesinin verilip verilmediği ve premium durumu (şu anda satın alma yoktur; bu değer her zaman “kapalı”dır).</td></tr>
+          <tr><td>Spin bakiyesi</td><td>Kalan spin hakkınız ve başlangıç bakiyesinin verilip verilmediği.</td></tr>
+          <tr><td>Premium kaydı</td><td>Premium satın aldıysanız Google Play'in doğruladığı satın alma kaydı: ürün kimliği, satın alma jetonu (purchase token), sipariş numarası, satın alma zamanı ve son doğrulama zamanı. Premium'un internetsiz de tanınması için cihazda tutulur; bize gönderilmez.</td></tr>
         </tbody>
       </table>
       <p>Draft oyununda girebileceğiniz oyuncu takma adları yalnızca o oyun süresince bellekte tutulur; kaydedilmez ve hiçbir yere gönderilmez.</p>
@@ -75,39 +77,48 @@
       <p>Reklam gösterilip gösterilmeyeceğine Google'ın onay aracının bildirdiği sonuç karar verir. Kişiselleştirilmiş reklamları reddetmeniz tüm reklamları engellemeyebilir: Google, seçiminize ve yerel mevzuata göre kişiselleştirilmemiş veya sınırlı reklamlar sunabilir.</p>
       <p>Onay formu gösterilmesi gereken bölgelerde, tercihinizi istediğiniz zaman <em>Ayarlar &gt; Gizlilik &gt; Reklam gizlilik tercihleri</em> bölümünden değiştirebilirsiniz.</p>
 
-      <h2>5. Üçüncü taraf hizmetler</h2>
-      <p>Uygulamanın kişisel veri işleyebilen tek üçüncü taraf hizmeti, yukarıda açıklanan <strong>Google AdMob ve Google UMP</strong>'dir (Google LLC). Uygulama analiz, çökme raporlama, sosyal giriş veya uygulama içi satın alma hizmeti kullanmaz. Yazı tipleri ve sesler uygulamanın içinde gelir; bunlar için internetten indirme yapılmaz. Uygulamayı Google Play'den indirdiğinizde Google Play'in kendi gizlilik politikası geçerlidir.</p>
+      <h2>5. Premium satın alma (Google Play Billing)</h2>
+      <p><strong>Premium, Spin4Fun 1.0 sürümüyle gelecek isteğe bağlı bir özelliktir.</strong> Daha önceki test sürümlerinde satın alma yoktur. Bu bölüm, 1.0 sürümü ve sonrası için geçerlidir.</p>
+      <p>Premium, Google Play üzerinden yapılan tek seferlik, abonelik olmayan bir uygulama içi satın almadır. Satın alma ve ödeme tamamen Google Play tarafından işlenir; ödeme yönteminizi, kart bilgilerinizi veya fatura adresinizi görmeyiz ve saklamayız. Fiyat, Google Play'in bölgenize göre gösterdiği fiyattır.</p>
+      <p>Satın alma tamamlandığında uygulama, Google Play Billing kitaplığı aracılığıyla Google Play'den satın alma kaydını (ürün kimliği, satın alma jetonu, sipariş numarası, satın alma zamanı ve durumu) alır, satın almayı Google Play'e onaylar (acknowledge) ve Premium'u açar. Bu kayıt yalnızca cihazınızda saklanır; kendi sunucumuz olmadığı için bize iletilmez.</p>
+      <p>Uygulama internete bağlıyken açıldığında ve ön plana döndüğünde, Premium sahipliğinizi Google Play'den yeniden kontrol eder. Böylece aynı Google hesabıyla yeniden yükleme veya cihaz değişikliğinden sonra Premium geri yüklenebilir; iade edilen veya iptal edilen satın almalarda Premium kaldırılır. İade talepleri Google Play üzerinden yapılır. Google'ın bu kapsamdaki veri işleme faaliyetlerine <a href="https://policies.google.com/privacy" rel="noopener">Google Gizlilik Politikası</a> ve Google Play hizmet şartları uygulanır.</p>
+      <p>Premium kullanıcılar için reklam onayı istenmez, reklam SDK'sı başlatılmaz ve reklam isteği yapılmaz.</p>
 
-      <h2>6. Seçenekleriniz</h2>
+      <h2>6. Üçüncü taraf hizmetler</h2>
+      <p>Uygulamanın kişisel veri işleyebilen üçüncü taraf hizmetleri, yukarıda açıklanan <strong>Google AdMob, Google UMP ve Google Play Billing</strong>'dir (Google LLC). Uygulama analiz, çökme raporlama veya sosyal giriş hizmeti kullanmaz. Yazı tipleri ve sesler uygulamanın içinde gelir; bunlar için internetten indirme yapılmaz. Uygulamayı Google Play'den indirdiğinizde Google Play'in kendi gizlilik politikası geçerlidir.</p>
+
+      <h2>7. Seçenekleriniz</h2>
       <ul>
         <li><strong>Reklam izlemek isteğe bağlıdır.</strong> Reklam izlemeden de mevcut bakiyenizle oynayabilirsiniz.</li>
+        <li><strong>Premium isteğe bağlıdır.</strong> Satın almalarınızı ve iade taleplerinizi Google Play hesabınızdan yönetebilirsiniz. Premium'u <em>Ayarlar &gt; Premium &gt; Satın alımları geri yükle</em> ile aynı Google hesabında geri yükleyebilirsiniz.</li>
         <li><strong>Reklam onayı:</strong> Gerektiği bölgelerde <em>Ayarlar &gt; Gizlilik</em> bölümünden onay tercihinizi değiştirebilirsiniz.</li>
         <li><strong>Reklam kimliği:</strong> Android ayarlarından (cihaza göre <em>Ayarlar &gt; Gizlilik &gt; Reklamlar</em> veya <em>Ayarlar &gt; Google &gt; Reklamlar</em>) reklam kimliğinizi sıfırlayabilir veya silebilirsiniz.</li>
         <li><strong>Yerel veriler:</strong> Uygulama verilerini temizleyerek veya uygulamayı kaldırarak cihazınızdaki tüm Spin4Fun verilerini silebilirsiniz.</li>
         <li><strong>Google'daki veriler:</strong> Google'ın işlediği verilerle ilgili talepleriniz için Google'ın gizlilik araçlarını kullanabilirsiniz. Biz bu verilere erişemediğimiz için silme veya kopyalama talebini bizim üzerimizden karşılayamayız.</li>
       </ul>
 
-      <h2>7. Kullanılan izinler</h2>
+      <h2>8. Kullanılan izinler</h2>
       <p>Android uygulaması şu izinleri içerir:</p>
       <ul>
         <li><strong>İnternet erişimi, ağ ve Wi-Fi durumunu görüntüleme:</strong> bağlantı kontrolü ve reklamların yüklenmesi için.</li>
         <li><strong>Reklam kimliği</strong> (<code>AD_ID</code>) ve Android'in reklam API'leri (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>): Google Mobile Ads SDK tarafından eklenir. Destekleyen cihazlarda Google, reklam ölçümü ve ilgi alanına dayalı reklam için Android Privacy Sandbox API'lerini kullanabilir; bunları cihazınızın Gizlilik &gt; Reklamlar ayarlarından yönetebilirsiniz.</li>
-        <li><strong>Cihazı uyanık tutma</strong> (<code>WAKE_LOCK</code>): Google Mobile Ads SDK'nın arka plan işlemleri için kütüphane tarafından eklenir.</li>
+        <li><strong>Google Play faturalama</strong> (<code>com.android.vending.BILLING</code>): Premium satın alma ve geri yükleme için.</li>
+        <li><strong>Cihazı uyanık tutma ve ön plan hizmeti</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): Google Mobile Ads SDK'nın kullandığı Android arka plan görev kütüphanesi (WorkManager) tarafından eklenir. Uygulama bu izinlerle arka planda ses çalmaz veya konum kullanmaz.</li>
         <li><strong>Titreşim:</strong> dokunsal geri bildirim için.</li>
         <li><strong>Ses ayarlarını değiştirme</strong> (<code>MODIFY_AUDIO_SETTINGS</code>): oyun seslerinin çalınması için.</li>
       </ul>
       <p>Uygulama mikrofonu kullanmaz ve ses kaydı yapmaz; arka planda ses çalmaz; konum, kişiler, kamera, fotoğraflar veya dosyalarınıza erişmez ve diğer uygulamaların üzerinde görüntü göstermez.</p>
 
-      <h2>8. Çocuklar</h2>
+      <h2>9. Çocuklar</h2>
       <p>Spin4Fun arkadaş grupları için tasarlanmış bir parti oyunudur ve 13 yaşın altındaki çocuklara yönelik değildir. 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamayız.</p>
 
-      <h2>9. Güvenlik ve saklama süresi</h2>
+      <h2>10. Güvenlik ve saklama süresi</h2>
       <p>Bize hiçbir kişisel veri gönderilmediği için sunucularımızda saklanan bir veri yoktur. Cihazınızdaki veriler, siz silene veya uygulamayı kaldırana kadar cihazınızda kalır. Google'ın sakladığı verilerin süresi Google'ın politikalarına tabidir.</p>
 
-      <h2>10. Değişiklikler</h2>
-      <p>Uygulama değiştiğinde (örneğin uygulama içi satın alma eklendiğinde) bu politikayı güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yayımlanır ve en üstteki tarih değiştirilir.</p>
+      <h2>11. Değişiklikler</h2>
+      <p>Uygulama değiştiğinde bu politikayı güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yayımlanır ve en üstteki tarih değiştirilir.</p>
 
-      <h2>11. İletişim</h2>
+      <h2>12. İletişim</h2>
       <p>Gizlilikle ilgili sorularınız için: <a href="mailto:bedranmk@gmail.com">bedranmk@gmail.com</a></p>
     </article>
 
@@ -129,6 +140,7 @@
           <li>We run no servers. Your settings and spin balance are stored only on your device and are never sent to us.</li>
           <li>Rewarded ads are served by Google AdMob. Google may process device information such as the advertising ID under its own policies.</li>
           <li>Where the law requires it, Google's consent form is shown before any ad; you can change your choice inside the app.</li>
+          <li>Optional Premium, coming with version 1.0, is a one-time purchase through Google Play. Google Play processes the payment; we never see your card or payment details.</li>
           <li>We use no analytics or crash-reporting tools.</li>
         </ul>
       </div>
@@ -141,7 +153,8 @@
           <tr><td>App settings</td><td>Language (picked from your device language on first launch), sound and haptics on/off, enabled content categories.</td></tr>
           <tr><td>Game preferences</td><td>The timer mode, timer value and player count you chose for each game.</td></tr>
           <tr><td>Hidden cards</td><td>The list of content cards you chose to hide.</td></tr>
-          <tr><td>Spin balance</td><td>Your remaining spins, whether the starting balance was granted, and a premium flag (there are no purchases at present; this flag is always “off”).</td></tr>
+          <tr><td>Spin balance</td><td>Your remaining spins and whether the starting balance was granted.</td></tr>
+          <tr><td>Premium record</td><td>If you bought Premium, the purchase record verified by Google Play: product ID, purchase token, order number, purchase time and last verification time. It is kept on your device so Premium is recognised offline; it is not sent to us.</td></tr>
         </tbody>
       </table>
       <p>Player nicknames you may type in the Draft game are kept in memory only for that game; they are not saved and not sent anywhere.</p>
@@ -166,39 +179,48 @@
       <p>Whether ads may be requested is decided by the result Google's consent tool reports. Declining personalised ads does not necessarily block all ads: depending on your choice and local law, Google may serve non-personalised or limited ads.</p>
       <p>In regions where the consent form applies, you can change your choice at any time under <em>Settings &gt; Privacy &gt; Ad privacy choices</em>.</p>
 
-      <h2>5. Third-party services</h2>
-      <p>The only third-party services in the app that may process personal data are <strong>Google AdMob and Google UMP</strong> (Google LLC), described above. The app uses no analytics, crash reporting, social login or in-app purchase services. Fonts and sounds ship inside the app; nothing is downloaded for them. When you download the app from Google Play, Google Play's own privacy policy applies.</p>
+      <h2>5. Premium purchase (Google Play Billing)</h2>
+      <p><strong>Premium is an optional feature coming with Spin4Fun version 1.0.</strong> Earlier test versions contain no purchases. This section applies to version 1.0 and later.</p>
+      <p>Premium is a one-time, non-subscription in-app purchase made through Google Play. The purchase and payment are handled entirely by Google Play; we do not see or store your payment method, card details or billing address. The price is the one Google Play shows for your region.</p>
+      <p>When a purchase completes, the app receives the purchase record from Google Play through the Google Play Billing Library (product ID, purchase token, order number, purchase time and state), acknowledges the purchase to Google Play and turns Premium on. This record is stored only on your device; because we run no servers, it is not sent to us.</p>
+      <p>When the app is opened or returns to the foreground while online, it checks your Premium ownership with Google Play again. This lets Premium be restored after reinstalling or switching devices with the same Google account, and removes Premium if the purchase was refunded or revoked. Refunds are requested through Google Play. Google's processing in this context is governed by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and the Google Play terms of service.</p>
+      <p>For Premium users the app does not ask for ad consent, does not start the ads SDK and makes no ad requests.</p>
 
-      <h2>6. Your choices</h2>
+      <h2>6. Third-party services</h2>
+      <p>The third-party services in the app that may process personal data are <strong>Google AdMob, Google UMP and Google Play Billing</strong> (Google LLC), described above. The app uses no analytics, crash reporting or social login services. Fonts and sounds ship inside the app; nothing is downloaded for them. When you download the app from Google Play, Google Play's own privacy policy applies.</p>
+
+      <h2>7. Your choices</h2>
       <ul>
         <li><strong>Watching ads is optional.</strong> You can play with your current balance without watching any ad.</li>
+        <li><strong>Premium is optional.</strong> Manage your purchases and refund requests in your Google Play account. Restore Premium on the same Google account under <em>Settings &gt; Premium &gt; Restore purchases</em>.</li>
         <li><strong>Ad consent:</strong> where applicable, change your consent choice under <em>Settings &gt; Privacy</em>.</li>
         <li><strong>Advertising ID:</strong> reset or delete it in Android settings (depending on the device, <em>Settings &gt; Privacy &gt; Ads</em> or <em>Settings &gt; Google &gt; Ads</em>).</li>
         <li><strong>Local data:</strong> clear the app's data or uninstall the app to delete all Spin4Fun data on your device.</li>
         <li><strong>Data held by Google:</strong> use Google's privacy tools for requests about data Google processes. Because we cannot access that data, we cannot fulfil deletion or access requests for it ourselves.</li>
       </ul>
 
-      <h2>7. Permissions used</h2>
+      <h2>8. Permissions used</h2>
       <p>The Android app includes the following permissions:</p>
       <ul>
         <li><strong>Internet access, view network and Wi-Fi state:</strong> for the connectivity check and loading ads.</li>
         <li><strong>Advertising ID</strong> (<code>AD_ID</code>) and Android's ad services APIs (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>): added by the Google Mobile Ads SDK. On supported devices Google may use the Android Privacy Sandbox APIs for ad measurement and interest-based ads; you can manage them in your device's Privacy &gt; Ads settings.</li>
-        <li><strong>Keep the device awake</strong> (<code>WAKE_LOCK</code>): added by the Google Mobile Ads SDK library for its background work.</li>
+        <li><strong>Google Play billing</strong> (<code>com.android.vending.BILLING</code>): to buy and restore Premium.</li>
+        <li><strong>Keep the device awake and foreground service</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): added by the Android background-task library (WorkManager) used by the Google Mobile Ads SDK. The app does not use them to play audio in the background or to use location.</li>
         <li><strong>Vibration:</strong> for haptic feedback.</li>
         <li><strong>Change audio settings</strong> (<code>MODIFY_AUDIO_SETTINGS</code>): to play game sounds.</li>
       </ul>
       <p>The app does not use the microphone or record audio, does not play audio in the background, does not access your location, contacts, camera, photos or files, and does not draw over other apps.</p>
 
-      <h2>8. Children</h2>
+      <h2>9. Children</h2>
       <p>Spin4Fun is a party game designed for groups of friends and is not directed at children under 13. We do not knowingly collect personal data from children under 13.</p>
 
-      <h2>9. Security and retention</h2>
+      <h2>10. Security and retention</h2>
       <p>Because no personal data is sent to us, we keep none on any server. Data on your device stays there until you delete it or uninstall the app. Retention of data held by Google is governed by Google's policies.</p>
 
-      <h2>10. Changes</h2>
-      <p>We may update this policy when the app changes (for example if in-app purchases are added). The current version is always published on this page with the date at the top updated.</p>
+      <h2>11. Changes</h2>
+      <p>We may update this policy when the app changes. The current version is always published on this page with the date at the top updated.</p>
 
-      <h2>11. Contact</h2>
+      <h2>12. Contact</h2>
       <p>For privacy questions: <a href="mailto:bedranmk@gmail.com">bedranmk@gmail.com</a></p>
     </article>
   </main>
