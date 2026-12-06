@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QAOPY DevTools privacy policy</title>
+<style>
+:root {color-scheme:light dark;--accent:#00776e}
+* {box-sizing:border-box}
+body {margin:0;font:1.05rem/1.7 system-ui,sans-serif;color:#182f3b;background:#f7faf9}
+main {max-width:74ch;margin:auto;padding:clamp(1rem,4vw,3rem);border-top:5px solid var(--accent)}
+h1 {font-size:clamp(2rem,6vw,3.2rem);line-height:1.12;letter-spacing:-.04em}
+h2 {font-size:1.3rem;color:var(--accent);margin:0}
+section {margin-top:2rem;border-top:1px solid #84989166;padding-top:1.4rem}
+p {margin:.6rem 0}
+@media(prefers-color-scheme:dark) {body {background:#101e28;color:#e5eeed} :root {--accent:#78e3ce}}
+</style></head><body><main>
+<h1>QAOPY DevTools privacy policy</h1>
+<p>QAOPY processes inspected-page network activity and recorded interactions on the device. The reviewed extension contains no analytics client, remote AI service, external script or CDN dependency. There is no QAOPY collection endpoint in the package.</p>
+<section><h2>Inspected traffic</h2><p>The open DevTools panel can display complete URLs, headers, request bodies and response bodies, including credentials and personal information. The network list is held in panel memory under configurable retention limits. Pinned requests are session-only. Clear the list or close DevTools when finished. The Developer Tools editors process their inputs locally.</p></section>
+<section><h2>Replay and mock responses</h2><p>Choosing Send transmits the edited method, URL, allowed headers and body to the chosen HTTP(S) destination. The browser may follow redirects or apply its normal credential policies. Importing a cURL command only fills the editor. Activating a mock stores the URL and configured response locally and installs a browser redirect rule. Matching requests can receive the configured response while the rule is active. For new mock drafts, QAOPY masks recognized credential fields in captured JSON and URLs. Opaque captured bodies start as an empty JSON object. Activation saves the URL and body as edited. Review both for private data. Clearing a mock removes its stored definition and browser redirect rule.</p></section>
+<section><h2>Local storage</h2><p>Favorites, folders, user-saved UI and combined scenarios, and mock configurations use Chrome extension local storage. Language, column preferences and network retention limits use localStorage. No extension code uses Chrome sync storage. Favorites strip authentication headers and mask query values and recognized body fields. Recorder avoids known sensitive inputs, including password fields, but ordinary form values, locators, scenario names, manually entered assertions and expectations can contain private data. Local storage is not a secret vault. Remove individual favorites and mocks in the panel. Removing the extension removes its extension storage. Exported files and clipboard contents must be managed separately.</p></section>
+<section><h2>Copy, export and screenshots</h2><p>Clipboard writes and local downloads are user actions. Copy cURL intentionally copies the captured request with its original Authorization, cookies, query parameters and body. Anyone with access to the clipboard or pasted command may obtain those values. Compare can read clipboard text when the user chooses Paste. Network text exports use sanitization for known credential patterns, headers, URL parameters and supported bodies. Rules cannot reliably identify personal data or secrets in arbitrary path segments, free text or custom fields. Review exports and generated tests before sharing. Screenshots capture visible page pixels without masking. Attaching a screenshot to a text evidence report requires a separate confirmation.</p></section>
+<section><h2>Generated tests</h2><p>QAOPY generates code locally. Executing downloaded code in an external test runner can cause browser actions and network requests to the test application. That traffic is controlled by the test and its runtime. QAOPY does not upload tests, screenshots or exports to a publisher service.</p></section>
+</main></body></html>
