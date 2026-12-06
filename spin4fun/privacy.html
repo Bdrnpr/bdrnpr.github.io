@@ -72,6 +72,7 @@
 
       <h2>4. Reklam onayı ve gizlilik tercihleri</h2>
       <p>Herhangi bir reklam isteğinden önce uygulama, Google'ın <strong>Kullanıcı Mesajlaşma Platformu (UMP)</strong> aracılığıyla onay durumunuzu kontrol eder. Bulunduğunuz bölgede yasal olarak gerekiyorsa (örneğin Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre) Google'ın onay formu gösterilir. Onay durumunuz reklam isteğine izin vermiyorsa uygulama reklam isteği yapmaz; bu durumda reklamla spin kazanılamaz, ancak mevcut bakiyenizle oynamaya devam edebilirsiniz.</p>
+      <p>Reklam gösterilip gösterilmeyeceğine Google'ın onay aracının bildirdiği sonuç karar verir. Kişiselleştirilmiş reklamları reddetmeniz tüm reklamları engellemeyebilir: Google, seçiminize ve yerel mevzuata göre kişiselleştirilmemiş veya sınırlı reklamlar sunabilir.</p>
       <p>Onay formu gösterilmesi gereken bölgelerde, tercihinizi istediğiniz zaman <em>Ayarlar &gt; Gizlilik &gt; Reklam gizlilik tercihleri</em> bölümünden değiştirebilirsiniz.</p>
 
       <h2>5. Üçüncü taraf hizmetler</h2>
@@ -87,7 +88,15 @@
       </ul>
 
       <h2>7. Kullanılan izinler</h2>
-      <p>Uygulama internet erişimi ve ağ durumunu görüntüleme (bağlantı kontrolü ve reklamlar için), reklam kimliği (AdMob için) ve titreşim (dokunsal geri bildirim için) izinlerini kullanır. Uygulama mikrofonu kullanmaz ve ses kaydı yapmaz; konum, kişiler, kamera veya dosyalarınıza erişmez.</p>
+      <p>Android uygulaması şu izinleri içerir:</p>
+      <ul>
+        <li><strong>İnternet erişimi, ağ ve Wi-Fi durumunu görüntüleme:</strong> bağlantı kontrolü ve reklamların yüklenmesi için.</li>
+        <li><strong>Reklam kimliği</strong> (<code>AD_ID</code>) ve Android'in reklam API'leri (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>): Google Mobile Ads SDK tarafından eklenir. Destekleyen cihazlarda Google, reklam ölçümü ve ilgi alanına dayalı reklam için Android Privacy Sandbox API'lerini kullanabilir; bunları cihazınızın Gizlilik &gt; Reklamlar ayarlarından yönetebilirsiniz.</li>
+        <li><strong>Cihazı uyanık tutma</strong> (<code>WAKE_LOCK</code>): Google Mobile Ads SDK'nın arka plan işlemleri için kütüphane tarafından eklenir.</li>
+        <li><strong>Titreşim:</strong> dokunsal geri bildirim için.</li>
+        <li><strong>Ses ayarlarını değiştirme</strong> (<code>MODIFY_AUDIO_SETTINGS</code>): oyun seslerinin çalınması için.</li>
+      </ul>
+      <p>Uygulama mikrofonu kullanmaz ve ses kaydı yapmaz; arka planda ses çalmaz; konum, kişiler, kamera, fotoğraflar veya dosyalarınıza erişmez ve diğer uygulamaların üzerinde görüntü göstermez.</p>
 
       <h2>8. Çocuklar</h2>
       <p>Spin4Fun arkadaş grupları için tasarlanmış bir parti oyunudur ve 13 yaşın altındaki çocuklara yönelik değildir. 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamayız.</p>
@@ -154,6 +163,7 @@
 
       <h2>4. Ad consent and privacy choices</h2>
       <p>Before any ad request, the app checks your consent status through Google's <strong>User Messaging Platform (UMP)</strong>. If the law in your region requires it (for example the European Economic Area, the United Kingdom and Switzerland), Google's consent form is shown. If your consent status does not allow ad requests, the app makes none; you then cannot earn spins from ads, but you can keep playing with your current balance.</p>
+      <p>Whether ads may be requested is decided by the result Google's consent tool reports. Declining personalised ads does not necessarily block all ads: depending on your choice and local law, Google may serve non-personalised or limited ads.</p>
       <p>In regions where the consent form applies, you can change your choice at any time under <em>Settings &gt; Privacy &gt; Ad privacy choices</em>.</p>
 
       <h2>5. Third-party services</h2>
@@ -169,7 +179,15 @@
       </ul>
 
       <h2>7. Permissions used</h2>
-      <p>The app uses internet access and network-state permissions (for the connectivity check and ads), the advertising ID permission (for AdMob) and vibration (for haptic feedback). The app does not use the microphone or record audio, and it does not access your location, contacts, camera or files.</p>
+      <p>The Android app includes the following permissions:</p>
+      <ul>
+        <li><strong>Internet access, view network and Wi-Fi state:</strong> for the connectivity check and loading ads.</li>
+        <li><strong>Advertising ID</strong> (<code>AD_ID</code>) and Android's ad services APIs (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>): added by the Google Mobile Ads SDK. On supported devices Google may use the Android Privacy Sandbox APIs for ad measurement and interest-based ads; you can manage them in your device's Privacy &gt; Ads settings.</li>
+        <li><strong>Keep the device awake</strong> (<code>WAKE_LOCK</code>): added by the Google Mobile Ads SDK library for its background work.</li>
+        <li><strong>Vibration:</strong> for haptic feedback.</li>
+        <li><strong>Change audio settings</strong> (<code>MODIFY_AUDIO_SETTINGS</code>): to play game sounds.</li>
+      </ul>
+      <p>The app does not use the microphone or record audio, does not play audio in the background, does not access your location, contacts, camera, photos or files, and does not draw over other apps.</p>
 
       <h2>8. Children</h2>
       <p>Spin4Fun is a party game designed for groups of friends and is not directed at children under 13. We do not knowingly collect personal data from children under 13.</p>
